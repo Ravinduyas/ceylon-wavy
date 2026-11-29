@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Packages — Ceylon Wave Surf Camp, Sri Lanka</title>
+<meta name="description" content="Compare Ceylon Wave surf packages, find your match with a quick quiz, and see add-ons and booking terms.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div id="loader" aria-hidden="true"><div class="in">
+<svg width="88" height="44" viewBox="0 0 44 22" fill="none" stroke="#DE7352" stroke-width="2.4" stroke-linecap="round"><path d="M2 14c5-12 13-12 15-3s9 9 12 1 9-8 13 2"/><path d="M2 20c7-4 14-4 20 0s14 4 20 0"/></svg>
+<span>CEYLON WAVE</span><div class="bar"><i></i></div>
+</div></div>
+<div id="progress" aria-hidden="true"></div>
+<button id="totop" aria-label="Back to top">↑</button>
+
+<header>
+<div class="wrap nav">
+<a href="index.html" class="logo" aria-label="Ceylon Wave home">
+<svg width="44" height="22" viewBox="0 0 44 22" fill="none" stroke="#DE7352" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M2 14c5-12 13-12 15-3s9 9 12 1 9-8 13 2"/><path d="M2 20c7-4 14-4 20 0s14 4 20 0"/></svg>
+<span>CEYLON WAVE</span>
+</a>
+<nav>
+<a href="camp.html">The Camp</a>
+<a href="week.html">Your Week</a>
+<a href="packages.html">Packages</a>
+<a href="rooms.html">Rooms</a>
+<a href="spots.html">Surf Spots</a>
+<a href="index.html#faq">FAQ</a>
+<a href="index.html#contact" class="book">Book Now</a>
+</nav>
+</div>
+</header>
+
+<main id="top">
+<div class="wrap">
+
+<section class="ph">
+<div class="bg"><img src="images/hero-surfer-sunset.jpg" alt="Surfer carrying a longboard along the beach at sunset"></div>
+<div class="txt">
+<span class="crumbs"><a href="index.html">Home</a> / Packages</span>
+<h1>Packages</h1>
+<p>Every week includes your room, breakfast daily, six dinners, boards, rash guards and yoga. You choose how much you want to surf.</p>
+<div class="chips"><span class="chip">7 nights</span><span class="chip">All levels</span><span class="chip">Equipment included</span></div>
+</div>
+<span class="scroll" aria-hidden="true"></span>
+</section>
+
+<!-- PACKAGE CARDS -->
+<section class="sec">
+<div class="head">
+<span class="eyebrow">Weekly packages · 7 nights</span>
+<h2>Choose your week</h2>
+</div>
+<div class="grid pk">
+<div data-pkg="Surf &amp; Yoga">
+<h3>Surf &amp; Yoga</h3>
+<p>A balanced week for first-timers who want to surf and switch off.</p>
+<ul><li>6 surf lessons</li><li>Daily yoga</li><li>Surf theory session</li><li>1 video analysis</li></ul>
+<div class="price">From [YOUR PRICE] <small>/ week</small></div>
+<a href="index.html?package=Surf%20%26%20Yoga#contact" class="link">Book this week</a>
+</div>
+<div class="hot" data-pkg="Easy Surf">
+<span class="tag">Most popular</span>
+<h3>Easy Surf</h3>
+<p>Lessons every day with plenty of free time to explore the coast.</p>
+<ul><li>6 surf lessons</li><li>Yoga sessions</li><li>2 video analyses</li><li>Day trip included</li></ul>
+<div class="price">From [YOUR PRICE] <small>/ week</small></div>
+<a href="index.html?package=Easy%20Surf#contact" class="btn" style="align-self:flex-start">Book this week</a>
+</div>
+<div data-pkg="Full Surf">
+<h3>Full Surf</h3>
+<p>Two sessions most days for the fastest progress in a week.</p>
+<ul><li>11 surf lessons</li><li>Yoga sessions</li><li>Video analysis after sessions</li><li>Surf guiding to nearby breaks</li></ul>
+<div class="price">From [YOUR PRICE] <small>/ week</small></div>
+<a href="index.html?package=Full%20Surf#contact" class="link">Book this week</a>
+</div>
+</div>
+</section>
+
+<!-- QUIZ -->
+<section class="sec" style="padding-top:0">
+<div class="quiz">
+<form id="quiz" onsubmit="return false">
+<span class="eyebrow">Not sure?</span>
+<h2 style="margin-bottom:1.6rem">Find your package in 3 taps</h2>
+<fieldset><legend>How much have you surfed?</legend><div class="opts">
+<label><input type="radio" name="level" value="new"><span>Never / once or twice</span></label>
+<label><input type="radio" name="level" value="some"><span>A few lessons</span></label>
+<label><input type="radio" name="level" value="good"><span>I can catch green waves</span></label>
+</div></fieldset>
+<fieldset><legend>How much surfing do you want?</legend><div class="opts">
+<label><input type="radio" name="surf" value="little"><span>Some — I want balance</span></label>
+<label><input type="radio" name="surf" value="daily"><span>Once a day</span></label>
+<label><input type="radio" name="surf" value="max"><span>As much as possible</span></label>
+</div></fieldset>
+<fieldset style="margin:0"><legend>What else matters most?</legend><div class="opts">
+<label><input type="radio" name="vibe" value="chill"><span>Yoga &amp; relaxing</span></label>
+<label><input type="radio" name="vibe" value="explore"><span>Exploring the coast</span></label>
+<label><input type="radio" name="vibe" value="progress"><span>Getting better fast</span></label>
+</div></fieldset>
+</form>
+<div id="quizresult" aria-live="polite">
+<span class="eyebrow">Your match</span>
+<h3>Answer the three questions</h3>
+<p>We will suggest the package that fits you best and highlight it above.</p>
+</div>
+</div>
+</section>
+
+<!-- COMPARE -->
+<section class="sec" style="padding-top:0">
+<div class="head">
+<span class="eyebrow">Side by side</span>
+<h2>Compare packages</h2>
+</div>
+<div class="compare-wrap">
+<table class="compare">
+<thead><tr><th scope="col"><span class="sr" style="font-family:Jost;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">Included</span></th><th scope="col">Surf &amp; Yoga</th><th scope="col" class="hl">Easy Surf</th><th scope="col">Full Surf</th></tr></thead>
+<tbody>
+<tr><td>Nights of accommodation</td><td>7</td><td class="hl">7</td><td>7</td></tr>
+<tr><td>Surf lessons</td><td>6</td><td class="hl">6</td><td>11</td></tr>
+<tr><td>Yoga</td><td>Daily</td><td class="hl">Sessions</td><td>Sessions</td></tr>
+<tr><td>Video analysis</td><td>1</td><td class="hl">2</td><td>After sessions</td></tr>
+<tr><td>Breakfast daily &amp; 6 dinners</td><td><span class="yes" aria-label="Yes">✓</span></td><td class="hl"><span class="yes" aria-label="Yes">✓</span></td><td><span class="yes" aria-label="Yes">✓</span></td></tr>
+<tr><td>Board &amp; rash guard</td><td><span class="yes" aria-label="Yes">✓</span></td><td class="hl"><span class="yes" aria-label="Yes">✓</span></td><td><span class="yes" aria-label="Yes">✓</span></td></tr>
+<tr><td>Day trip</td><td><span class="no" aria-label="No">—</span></td><td class="hl"><span class="yes" aria-label="Yes">✓</span></td><td><span class="no" aria-label="No">—</span></td></tr>
+<tr><td>Surf guiding to other breaks</td><td><span class="no" aria-label="No">—</span></td><td class="hl"><span class="no" aria-label="No">—</span></td><td><span class="yes" aria-label="Yes">✓</span></td></tr>
+<tr><td>Best for</td><td>First-timers</td><td class="hl">Beginners who like to explore</td><td>Fast progress</td></tr>
+<tr><td>Price from</td><td>[PRICE]</td><td class="hl">[PRICE]</td><td>[PRICE]</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<!-- ADD-ONS -->
+<section class="sec" style="padding-top:0">
+<div class="head">
+<span class="eyebrow">Extras</span>
+<h2>Add to your week</h2>
+</div>
+<div class="addons">
+<div class="addon"><span class="ic"><svg viewBox="0 0 24 24"><path d="M2 16l20-6-2-3-7 2-6-5-2 1 3 5-5 1-2-2-1 1z"/><path d="M3 21h18"/></svg></span><h3>Airport transfer</h3><p>Private car between Colombo airport (CMB) and the camp.</p><b>[YOUR PRICE] each way</b></div>
+<div class="addon"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path d="M5 21c0-4 3-7 7-7s7 3 7 7"/></svg></span><h3>Private lesson</h3><p>One-to-one coaching to work on exactly what you need.</p><b>[YOUR PRICE] / lesson</b></div>
+<div class="addon"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2c4 4 5 10 0 20C7 12 8 6 12 2z"/><path d="M12 7v10"/></svg></span><h3>Board rental</h3><p>Keep a board for free surfing outside lesson times.</p><b>[YOUR PRICE] / day</b></div>
+<div class="addon"><span class="ic"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><h3>Extra nights</h3><p>Stay longer before or after your package week.</p><b>[YOUR PRICE] / night</b></div>
+</div>
+</section>
+
+<!-- TERMS -->
+<section class="sec" style="padding-top:0">
+<div class="head">
+<span class="eyebrow">Booking</span>
+<h2>Good to know before you book</h2>
+</div>
+<div class="terms">
+<div data-reveal="up"><h3>Deposit</h3><p>[YOUR DEPOSIT TERMS — e.g. a deposit secures your dates, balance paid on arrival.]</p></div>
+<div data-reveal="up" style="--d:.09s"><h3>Cancellation</h3><p>[YOUR CANCELLATION POLICY — how much notice, what is refunded.]</p></div>
+<div data-reveal="up" style="--d:.18s"><h3>Arrival day</h3><p>[YOUR ARRIVAL DAY — e.g. weeks run Saturday to Saturday, or flexible arrival.]</p></div>
+</div>
+</section>
+
+<!-- PACKAGE FAQ -->
+<section class="sec" style="padding-top:0">
+<div class="faq">
+<div>
+<span class="eyebrow">Questions</span>
+<h2>Package FAQ</h2>
+</div>
+<div>
+<details open><summary>Can I switch packages after I arrive?</summary><p>Usually yes, if there is space in the lessons. Talk to your coach on the first evening.</p></details>
+<details><summary>Can I book fewer than 7 nights?</summary><p>[YOUR POLICY — for example, shorter stays are possible outside peak season.]</p></details>
+<details><summary>Can friends on different packages share a room?</summary><p>Of course. Packages and rooms are chosen separately, so you can mix and match.</p></details>
+<details><summary>What happens if there are no waves?</summary><p>The south coast rarely goes completely flat in season. If it does, we swap in theory, yoga, a trip or a session at a more exposed spot.</p></details>
+</div>
+</div>
+</section>
+
+<section class="cta" style="margin-bottom:var(--sec)">
+<div><h2>Found your week?</h2><p>Send us your dates and we will confirm availability, usually the same day.</p></div>
+<a href="index.html#contact" class="btn">Book now</a>
+</section>
+
+</div>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="fgrid">
+<div>
+<a href="index.html" class="logo"><svg width="44" height="22" viewBox="0 0 44 22" fill="none" stroke="#DE7352" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M2 14c5-12 13-12 15-3s9 9 12 1 9-8 13 2"/><path d="M2 20c7-4 14-4 20 0s14 4 20 0"/></svg><span>CEYLON WAVE</span></a>
+<p>Surf lessons, yoga and a place to stay on Sri Lanka's south coast.</p>
+</div>
+<div><span class="eyebrow">Explore</span><ul><li><a href="camp.html">The camp</a></li><li><a href="week.html">Your week</a></li><li><a href="packages.html">Packages</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="spots.html">Surf spots</a></li></ul></div>
+<div><span class="eyebrow">Contact</span><ul><li>[YOUR WHATSAPP NUMBER]</li><li>[YOUR EMAIL]</li><li>[YOUR HANDLE]</li><li><a href="index.html#faq">FAQ</a></li></ul></div>
+</div>
+<div class="fbar">
+<span>© 2026 Ceylon Wave</span>
+<span><a href="index.html">Terms</a> · <a href="index.html">Privacy</a></span>
+</div>
+<p class="credits">Photos via Wikimedia Commons: Rafael Leão (CC0), Annelicious i (CC BY-SA 4.0), Stilfehler (CC BY-SA 4.0), bady qb (CC0), Kent Wang (CC BY 4.0), Jan Kranendonk (CC BY-SA 4.0), Praveenshashika (CC BY-SA 4.0).</p>
+</div>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>

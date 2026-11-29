@@ -1,0 +1,5 @@
+index.backup.html
+index.before-*.html
+node_modules/
+.DS_Store
+Thumbs.db
